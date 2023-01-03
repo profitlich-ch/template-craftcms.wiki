@@ -31,6 +31,28 @@ eval `ssh-agent -s`
 ssh-add
 ```
 
+# PHP auf dem Hosting in der SSH Bash einrichten
+
+## Hostpoint
+https://support.hostpoint.ch/de/produkte/webhosting/haeufig-gestellte-fragen/pfade-verzeichnisse-system 
+````
+alias php='/usr/local/php81/bin/php' 
+echo "alias php='/usr/local/php81/bin/php'" >> ~/.bash_profile
+
+export PATH=/usr/local/php81/bin:$PATH
+echo "export PATH=/usr/local/php81/bin:\$PATH" >> ~/.bash_profile 
+````
+
+## Metanet
+https://support.metanet.ch/713#10591-php
+````
+alias php='/opt/php80/bin/php' 
+echo "alias php='/opt/php80/bin/php'" >> ~/.bash_profile
+
+export PATH=/opt/php80/bin:$PATH
+echo "export PATH=/opt/php80/bin:\$PATH" >> ~/.bash_profile 
+````
+
 # Projektspezifische Einstellungen
 
 ## Asset Volumen ausschliessen
