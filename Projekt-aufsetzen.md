@@ -16,6 +16,21 @@
     - Password Policy: Alle Schalter an, Minimum 20 Zeichen
     - AsyncQueue
 
+# SSH-Agent-Weiterleitung einrichten
+
+Für jedes Projekt muss der Hosting-Server in die Datei `~/.ssh/config` aufgenommen werden. 
+https://docs.github.com/de/developers/overview/using-ssh-agent-forwarding
+```
+Host SERVERNAME  
+    ForwardAgent yes
+```
+
+Einmalig normal per SSH verbinden und `ssh-add` ausführen:
+```
+eval `ssh-agent -s`
+ssh-add
+```
+
 # Projektspezifische Einstellungen
 
 ## Asset Volumen ausschliessen
