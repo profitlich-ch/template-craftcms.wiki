@@ -27,7 +27,7 @@ Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte 
     - Falls nicht: ```ssh-add --apple-use-keychain ~/.ssh/id_ed25519```
 - Per SSH verbinden mit Parameter `-A` vor Benutzernamen
 - Git clone beim ersten Mal
-– oder pull oder `git-pull --force` danach
+– oder pull oder `git pull --force` danach
 - Datenbank überschreiben
     - Metanet: `mysql -h 127.0.0.1 -u dev_profitlich_craft -p dev_profitlich_craft < dump.sql`
     - Hostpoint: `mysql -h HOSTINGBENUTZER.mysql.db.internal -u DATENBANKBENUTZER -p DATENBANK < dump.sql`
