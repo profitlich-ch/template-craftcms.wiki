@@ -18,5 +18,5 @@ ForwardAgent yes
 ## Schlüssel in Keychain aufnehmen
 Der private Schlüssel muss einmalig in die Keychain aufgenommen werden. Leider kann es sein, dass es bei jeder Sitzung wiederholt werden muss.
 ```
-ssh-add -K ~/.ssh/id_ed25519
+ssh-add --apple-use-keychain ~/.ssh/id_ed25519
 ```
