@@ -24,7 +24,7 @@ Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte 
 
 - Prüfen ob ssh-agent ausgeführt wird: `echo "$SSH_AUTH_SOCK"` (lokal)
 - Prüfen ob ssh-agent sichtbar ist: `ssh-add -L` 
-    - Falls nicht: `ssh-add SCHLÜSSEL` SCHLÜSSEL -> ~/.ssh/id_ed25519
+    - Falls nicht: ```ssh-add --apple-use-keychain ~/.ssh/id_ed25519```
 - Per SSH verbinden mit Parameter `-A` vor Benutzernamen
 - Git clone beim ersten Mal
 – oder pull oder `git-pull --force` danach
