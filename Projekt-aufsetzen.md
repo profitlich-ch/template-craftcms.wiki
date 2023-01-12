@@ -53,7 +53,7 @@ export PATH=/opt/php80/bin:$PATH
 echo "export PATH=/opt/php80/bin:\$PATH" >> ~/.bash_profile 
 ````
 
-##Cyon
+## Cyon
 https://www.cyon.ch/support/a/php-standardversion-fur-die-kommandozeile-festlegen
 
 # Projektspezifische Einstellungen
