@@ -8,8 +8,8 @@ https://docs.github.com/de/authentication/connecting-to-github-with-ssh/generati
 Danach muss der Schlüssel in Github abgelegt werden: 
 https://docs.github.com/de/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
 
-## Agent Forwarding aktivieren
-In der `/etc/ssh/ssh_config` das Agent Forwarding aktivieren (default ist false). etc ist ein symlink auf private/etc.
+## Gegebenenfalls Agent Forwarding aktivieren
+In der `/etc/ssh/ssh_config` das Agent Forwarding aktivieren (default ist true). etc ist ein symlink auf private/etc.
 /etc/ssh/ssh_config
 ````
 ForwardAgent yes
