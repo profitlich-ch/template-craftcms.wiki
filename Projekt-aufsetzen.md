@@ -56,6 +56,12 @@ echo "export PATH=/opt/php80/bin:\$PATH" >> ~/.bash_profile
 ## Cyon
 https://www.cyon.ch/support/a/php-standardversion-fur-die-kommandozeile-festlegen
 
+
+# Composer installieren
+
+Bei Cyon muss Composer zuerst installiert werden: https://www.cyon.ch/support/a/composer-installieren
+
+
 # Projektspezifische Einstellungen
 
 ## Asset Volumen ausschliessen
