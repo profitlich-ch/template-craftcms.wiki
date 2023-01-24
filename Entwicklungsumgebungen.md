@@ -17,8 +17,8 @@ Wenn wir nur Gestaltung und Struktur ändern, behalten wir die Datenbank auf dem
 ## Auf den staging oder production Server
 Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte einpflegen. Es denn, wir machen einen Redaktionsfreeze (ankündigen bitte). 
 
-- Prüfen ob ssh-agent ausgeführt wird: `echo "$SSH_AUTH_SOCK"` (lokal)
-- Prüfen ob ssh-agent sichtbar ist: `ssh-add -L` 
+- Lokal Prüfen ob ssh-agent ausgeführt wird: `echo "$SSH_AUTH_SOCK"`
+- Lokal prüfen ob ssh-agent sichtbar ist: `ssh-add -L` 
     - Falls nicht: ```ssh-add --apple-use-keychain ~/.ssh/id_ed25519```
 - Per SSH verbinden mit Parameter `-A` vor Benutzernamen
 - Git clone beim ersten Mal
