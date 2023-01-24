@@ -1,16 +1,11 @@
 Wenn wir nur Gestaltung und Struktur ändern, behalten wir die Datenbank auf dem Server Zielsystem ohne Änderung, wir überschreiben sie nicht. Redakteure können unterdessen weiterarbeiten. Wenn wir aber Inhalte ändern, sperren wir das Redaktionssystem auf dem Server Zielsystem gegen Bearbeitungen und überschreiben die Datenbank, wenn wir fertig sind.
 
-## Voraussetzungen
-- Die .env Datei ist _nicht_ im Git
-- ddev/config.yaml ist im Git
-- Aktuelle Version von rsync: `brew install rsync`
-
 ## Von ddev nach Github
 - (Werkzeuge › Projektkonfiguration › YAML-Änderungen anwenden)
 - `ddev ssh`
 - mysql dump in Hauptverzeichnis: `mysqldump --add-drop-database db > dump.sql`
 - `exit`
-- git push
+- git commit und push
 
 ## Von Github nach ddev
 - Git pull
@@ -34,7 +29,8 @@ Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte 
 - Update Craft dependencies `composer install --no-interaction`
 - Projektkonfiguration aktualisieren: `php craft up`
 
-## Von Server zu ddev
+## Von staging/production zu ddev
+Voraussetzung: Aktuelle Version von rsync: `brew install rsync`  
 - `ssh`
 - Datenbank dump: `mysqldump -u BENUTZERNAME -p DATENBANKNAME > dump.sql`
 - Assets kopieren: `rsync -a -e 'ssh -p 2121' profitlich-ssh@profitlich.ch:/staging.profitlich.ch/web/assets/ web/assets/`
