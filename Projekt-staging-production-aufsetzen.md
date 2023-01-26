@@ -7,6 +7,12 @@ Auf dem Server heissen die Domains und Ordner der Umgebung entsprechend
 | staging.domain.tld | staging.domain.tld | staging.domain.tld/web
 | domain.tld | domain.tld | domain.tld/web
 
+## PHP Version
+Beim Einstellen der PHP Version kann es sein, dass das Hosting die htaccess ändert (bei Cyon). Das ergibt eine Kollision mit git. Dann muss die ergänzte Zeile in die htaccess des Projekt aufgenommen werden.
+
+## PHP Einstellungen
+`allow_url_fopen` und `proc_*` müssen aktiviert sein.
+
 
 # SSH-Agent-Weiterleitung einrichten
 
