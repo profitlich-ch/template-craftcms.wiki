@@ -5,3 +5,7 @@ staging lädt auf den Entwicklungsserver
 live lädt auf den Live Server
 
 Achte darauf, dass die `ftpVerbindungStaging` und `ftpVerbindungLive` richtig angegeben sind.
+
+## Entwicklung starten
+
+Öffne in Visual Code den ganzen lokalen Ordner, nicht nur Dateien. Starte Gulp, indem Du Cmd + Shift + B drückst.
