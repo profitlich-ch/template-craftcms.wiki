@@ -1,11 +1,8 @@
-1. Github repository anlegen `domain.tld`
-2. Git repository clonen mit `git clone` [HTTPS URL]
-3. [Craft CMS installieren](https://craftcms.com/docs/4.x/installation.html)
-4. `.vscode`, `.gulpfile.js`, `.gitignore` von letztem Projekt kopieren
-5. `ddev config`: domain.tld, 
+1. Github repository auf Basis der Vorlage anlegen, mit Name `domain.tld`
+2. Git repository in VS Code clonen
+5. `ddev config`: domain.tld
 6. `colima start`
 7. `ddev start`
-8. `ddev status` um URL und Verbindung zu DB auszulesen
 9. `ddev ssh`
 10. `php craft setup`
 11. Daten aus Schritt ddev status verwenden. Site URL ist die ddev web URL.
