@@ -21,7 +21,7 @@ Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte 
 - Lokal prüfen ob ssh-agent sichtbar ist: `ssh-add -L` 
     - Falls nicht: ```ssh-add --apple-use-keychain ~/.ssh/id_ed25519```
 - Per SSH verbinden mit Parameter `-A` vor Benutzernamen
-- ’git clone‘ beim ersten Mal (mit git Adresse, nicht SSH)
+- `git clone` beim ersten Mal (mit git Adresse, nicht SSH)
 – oder pull oder `git pull --force` danach
 - Datenbank überschreiben
     - Metanet: `mysql -h 127.0.0.1 -u dev_profitlich_craft -p dev_profitlich_craft < dump.sql`
