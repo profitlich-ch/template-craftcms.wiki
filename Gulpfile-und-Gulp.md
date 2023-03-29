@@ -6,6 +6,18 @@ live lädt auf den Live Server
 
 Achte darauf, dass die `ftpVerbindungStaging` und `ftpVerbindungLive` richtig angegeben sind.
 
+
 ## Entwicklung starten
 
 Öffne in Visual Code den ganzen lokalen Ordner, nicht nur Dateien. Starte Gulp, indem Du Cmd + Shift + B drückst.
+
+
+## Update der Node Module
+
+https://nodejs.dev/learn/update-all-the-nodejs-dependencies-to-their-latest-version
+
+```
+$ sudo npm install -g npm-check-updates
+$ ncu -u
+$ npm install
+```
