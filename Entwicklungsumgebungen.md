@@ -14,7 +14,7 @@ Wenn wir nur Gestaltung und Struktur ändern, behalten wir die Datenbank auf dem
 - Update Craft dependencies `composer install --no-interaction`
 - Projektkonfiguration aktualisieren: `php craft up`
 
-## Auf den staging oder production Server
+## Von ddev nach staging/production
 Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte einpflegen. Es denn, wir machen einen Redaktionsfreeze (ankündigen bitte). Bitte vorab Hosting-spezifische Schritte [Projekt aufsetzen](https://github.com/profitlich-ch/profitlich-vorlage.ch/wiki/Projekt-aufsetzen) durchführen.
 
 - Lokal Prüfen ob ssh-agent ausgeführt wird: `echo "$SSH_AUTH_SOCK"`
