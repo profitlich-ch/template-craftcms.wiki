@@ -1,4 +1,6 @@
-`rsync -a -e [von] [nach]`
+Voraussetzung: Aktuelle Version von rsync: `brew install rsync`  
+- `ssh`
+- `rsync -a -e [von] [nach]`
 
 Nach dem Upload auf einen staging oder production Server müssen eventuell die Rechte angepasst werden `775`.
 
