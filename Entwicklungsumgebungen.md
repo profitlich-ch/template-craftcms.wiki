@@ -31,10 +31,10 @@ Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte 
 - Projektkonfiguration aktualisieren: `php craft up`
 
 ## Von staging/production zu ddev
-- ssh
+- Auf dem Hosting `ssh`
 - Datenbank dump: `mysqldump -u BENUTZERNAME -p DATENBANKNAME > dump.sql`
 - Datei herunterladen und in lokalen Projektordner legen (überschreiben)
-- mysql db < dump.sql
+- Auf ddev: `mysql db < dump.sql`
 
 ### Erläuterung des mysql Befehls
 **mysql | -h 127.0.0.1 | -u dev_profitlich_craft | -p | dev_profitlich_craft | < | dump.sql**
