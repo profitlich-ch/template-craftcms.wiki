@@ -14,6 +14,16 @@ Beim Einstellen der PHP Version kann es sein, dass das Hosting die htaccess änd
 `allow_url_fopen` und `proc_*` müssen aktiviert sein.
 
 
+# Datenbanken einrichten
+
+Manche Hoster geben ein Präfix vor, manche erlauben nur kurze Namen. Vom unten angegebenen Schema darf dann abgewichen werden. Ziel ist, dass erkennbar sind: staging, Domain und Toplevel-Domain und das CMS. So soll in der Hostingverwaltung erkennbar sein, wozu die Datenbank dient. Das verringert das Risiko unabsichtlicher Löschung.
+
+| Domain | Datenbankname | Datenbak-Benutzername
+|-|-|-
+| staging.domain.tld | staging_domaintld_craft | staging_domaintld_craft
+| domain.tld | domaintld_craft | domaintld_craft
+
+
 # SSH-Agent-Weiterleitung einrichten
 
 Für jedes Projekt muss der Hosting-Server in die Datei `~/.ssh/config` aufgenommen werden. 
