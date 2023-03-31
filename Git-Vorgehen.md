@@ -1,13 +1,16 @@
+# Normallfall 
 - Die aktuelle Version ist der main branch
 - TODO: Vorgehen mit Releases entwickeln (vor allem wenn das Projekt produktiv ist)
 - branch aus issue generieren in Github
-- pull request von issue branch nach main, dabei `close` in den Kommentar schreiben, um das issue zu schliessen
 - Schliesst der branch weitere issues, diese jweiles so mit ihrer Nummer angeben: `closes #0`
 - In VS Code alte branches löschen: `git fetch --prune`
 
-### Bei Konflikten
+# Bei Konflikten
 - Konflikt: dateModified config/project/config.yaml auf das neuere Datum (höhere Zahl)
 - Konflikt: fields, entries etc. absprechen, was bleibt und gelöscht wird
 - Merge
 - `checkout dev`, `git pull dev`
 - `checkout dev-name`, `git pull origin dev` (origin dev, weil sonst dev-name gepullt wird)
+
+# Issue durch bestehenden Commit schliessen
+Um einem issue im Nachhinein zuzuordnen, welcher commit es löst und schliesst, `fixed by ###` mit der commit Nummer in einen Kommentar schreiben.
