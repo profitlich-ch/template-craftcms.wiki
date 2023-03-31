@@ -31,17 +31,3 @@ Die Datenbank darf nicht überschrieben werden, wenn Redakteure bereits Inhalte 
 - Projektkonfiguration aktualisieren: `php craft up`
 
 ## Von staging/production zu ddev
-Voraussetzung: Aktuelle Version von rsync: `brew install rsync`  
-- `ssh`
-- Datenbank dump: `mysqldump -u BENUTZERNAME -p DATENBANKNAME > dump.sql`
-- Assets kopieren: `rsync -a -e 'ssh -p 2121' profitlich-ssh@profitlich.ch:/staging.profitlich.ch/web/assets/ web/assets/`
-
-
-### Erläuterung des mysql Befehls
-**mysql | -h 127.0.0.1 | -u dev_profitlich_craft | -p | dev_profitlich_craft | < | dump.sql**
-Rufe mySQL auf  
-Verbinde mit Host  
-Benutze ein Passwort  
-Datenbankname  
-überschreibe von  
-Datei, mit der überschrieben werden soll
