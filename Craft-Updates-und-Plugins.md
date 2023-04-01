@@ -5,8 +5,8 @@ https://nystudio107.com/blog/updating-craft-cms-without-headaches
 
 Stand 3.1.2023 darf Composer nicht höher als Version 2.2.15 sein (https://github.com/craftcms/cms/issues/12482)  
 ```
-composer self-update 2.2.15   // Stand 3.1.2023
 ddev ssh
+composer self-update 2.2.15   // Stand 3.1.2023
 composer update
 ```
 
