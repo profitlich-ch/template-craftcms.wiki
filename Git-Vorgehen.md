@@ -14,3 +14,10 @@
 
 # Issue durch bestehenden Commit schliessen
 Um einem issue im Nachhinein zuzuordnen, welcher commit es löst und schliesst, `fixed by ###` mit der commit Nummer in einen Kommentar schreiben.
+
+# Neu zur gitignore hinzugefügte Dateien aus git ausschliessen
+https://stackoverflow.com/a/26137730
+1. Ausstehende commits ausführen
+2. Mit `git rm -r --cached .` alle geänderten Dateien von der staging area entfernen
+3. `git add .`
+4. `git commit -m "Anpassugn an neue .gitignore"`
