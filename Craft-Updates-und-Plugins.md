@@ -8,6 +8,7 @@ Stand 3.1.2023 darf Composer nicht höher als Version 2.2.15 sein (https://githu
 ddev ssh
 composer self-update 2.2.15   // Stand 3.1.2023
 composer update
+php craft up
 ```
 
 
