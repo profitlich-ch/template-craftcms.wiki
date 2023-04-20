@@ -7,4 +7,5 @@ Per Homebrew: `brew install python`
 https://codetinkering.com/homebrew-python-not-found/
 
 ### Backup Skript installieren
+Mit pip  
 https://github.com/josegonzalez/python-github-backup
