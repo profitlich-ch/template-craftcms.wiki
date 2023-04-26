@@ -7,5 +7,5 @@ Per Homebrew: `brew install python`
 https://codetinkering.com/homebrew-python-not-found/
 
 ### Backup Skript installieren
-Mit pip  
-https://github.com/josegonzalez/python-github-backup
+Es braucht den Fork von froggleston, der die Nutzung von Fine Graded Tokens ermöglicht.
+`pip install git+https://github.com/froggleston/python-github-backup.git#egg=github-backup`
