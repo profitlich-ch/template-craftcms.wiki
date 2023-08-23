@@ -21,6 +21,7 @@ https://stackoverflow.com/a/26137730
 2. Mit `git rm -r --cached .` alle geänderten Dateien von der staging area entfernen
 3. `git add .`
 4. `git commit -m "Anpassung an neue .gitignore"`
+5. `git push`
 
 # In der Github Historie zurückgehen
 Um zu einem alten Stand auf Github zurückzugehen (wenn also schon gepusht wurde):
