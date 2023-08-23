@@ -1,4 +1,4 @@
-# Normallfall 
+# Normalfall 
 - Die aktuelle Version ist der main branch
 - TODO: Vorgehen mit Releases entwickeln (vor allem wenn das Projekt produktiv ist)
 - branch aus issue generieren in Github
