@@ -4,7 +4,6 @@
 Sollten nicht Datenbankfehler auftreten, kann die Datenbank gelöscht werden und ohne Inhalte von vorne begonnen werden. Die Struktur in Craft bleibt bestehen, dank der YAML Konfigurationsdateien.
 ````
 ddev delete --omit-snapshot
-
 ````
 Frontend öffnen
 Installieren
