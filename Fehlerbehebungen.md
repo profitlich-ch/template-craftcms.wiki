@@ -16,7 +16,7 @@ colima start
 ```
 
 ## Bekannte Fehler bisher:
-Steckenbleiben beim Task "user session is ready for ssh"
+* Steckenbleiben beim Task "user session is ready for ssh"
 
 # Datenbank
 Sollten nicht Datenbankfehler auftreten, kann die Datenbank gelöscht werden und ohne Inhalte von vorne begonnen werden. Die Struktur in Craft bleibt bestehen, dank der YAML Konfigurationsdateien.
