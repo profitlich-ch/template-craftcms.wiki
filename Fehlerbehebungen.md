@@ -28,3 +28,15 @@ Installieren
 
 ## Bekannte Fehler bisher:
 * SQLSTATE[42S22]: Column not found: 1054 Unknown column (Anlegen von CKEditor fields war nicht möglich)
+
+
+
+# Craft Probleme
+## CKEditor erzeugt SQLSTATE[42S22]: Column not found
+Dieser Fehler ist bisher direkt nach Aufsetzen eines neuen Projekts aufgetreten, wenn ein Feld vom Typ CKEditor angelegt wird. Die Deinstallation des Plugins hilft nicht. Stattdessen muss die [Datenbank neu erzeugt](https://stackoverflow.com/questions/76266496/ddev-is-there-a-command-to-re-create-an-empty-database) werden:
+```
+ddev delete --omit-snapshot
+ddev start
+ddev ssh
+php craft setup
+```
