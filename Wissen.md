@@ -2,7 +2,7 @@
 
 Um Testen (`p`, `h1`, `h2`, …) eine Klasse zu geben, braucht es folgenden Code. Wichtig: Das Model darf nicht `paragraph` und und `heading1` usw. heissen, sondern muss von den Standardnamen abweichen. In der JSON Ansicht wird das als Fehler markiert («Value is not accepted. Valid values: "heading1", "heading2", …», es funktioniert aber.
 
-`class` gibt dem Button im CKEditor einn Class, um den Button gestalten zu können. `view.classes` sind die Klassen, die dem Text zugewiesen werden (bereits im CKEditor und vor allem im Frontend).
+`class` gibt dem Button im CKEditor eine Class, um den Button gestalten zu können. `view.classes` sind die Klassen, die dem Text zugewiesen werden (bereits im CKEditor und vor allem im Frontend).
 
 ````js
 return {
